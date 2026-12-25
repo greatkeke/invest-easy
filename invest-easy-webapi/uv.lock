@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.14'",
@@ -859,7 +859,7 @@ wheels = [
 
 [[package]]
 name = "futu-api"
-version = "9.4.5408"
+version = "10.14.7408"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pandas" },
@@ -867,7 +867,7 @@ dependencies = [
     { name = "pycryptodome" },
     { name = "simplejson" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c0/94/35c8dd442c34dafb0b579d8383990146a3192865bc1431ac0ade6247491c/futu_api-9.4.5408.tar.gz", hash = "sha256:ac76b89f55885d7ad73c8515baed47c7ac87c6026fd8db2289d474b5f3e7a9bd", size = 4912979, upload-time = "2025-08-14T09:36:32.591Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/66/f4/fdadfa2ebb5b63e8be92fe3567f1a96be8ccae15126bda60613f1c6c2bf6/futu_api-10.14.7408.tar.gz", hash = "sha256:4650694dc702cc7a611daf42ef70fbb41ed2459450d5d210dd6efc1b5ba4f4b8", size = 6442175, upload-time = "2026-12-24T10:51:33.643Z" }
 
 [[package]]
 name = "greenlet"
@@ -1059,7 +1059,7 @@ requires-dist = [
     { name = "fastapi", extras = ["standard"], specifier = ">=0.120.4" },
     { name = "fastapi-users", extras = ["sqlalchemy"], specifier = ">=15.0.1" },
     { name = "fastapi-users-db-sqlalchemy", specifier = ">=7.0.0" },
-    { name = "futu-api", specifier = ">=9.4.5408" },
+    { name = "futu-api", specifier = ">=10.14.7408" },
     { name = "langchain", specifier = "==0.3.27" },
     { name = "langchain-community", specifier = "==0.3.31" },
     { name = "langchain-deepseek", specifier = "==0.1.4" },

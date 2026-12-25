@@ -11,7 +11,7 @@ dependencies = [
     "fastapi-users-db-sqlalchemy>=7.0.0",
     "fastapi-users[sqlalchemy]>=15.0.1",
     "fastapi[standard]>=0.120.4",
-    "futu-api>=9.4.5408",
+    "futu-api>=10.14.7408",
     "langchain==0.3.27",
     "langchain-community==0.3.31",
     "langchain-deepseek==0.1.4",
