@@ -13,7 +13,7 @@
           }
           <!-- Number Input -->
           @case ('NUMBER') {
-            <p-inputNumber [id]="item.name" [formControlName]="item.name" styleClass="w-full" />
+            <p-input-number [id]="item.name" [formControlName]="item.name" styleClass="w-full" />
           }
           <!-- Boolean Checkbox -->
           @case ('BOOLEAN') {
@@ -30,7 +30,7 @@
           }
           <!-- Phone Input -->
           @case ('PHONE') {
-            <p-inputMask [id]="item.name" [formControlName]="item.name" mask="(999) 999-9999"
+            <p-input-mask [id]="item.name" [formControlName]="item.name" mask="(999) 999-9999"
               styleClass="w-full" />
           }
           <!-- Address Textarea -->

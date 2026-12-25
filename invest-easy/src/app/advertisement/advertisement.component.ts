@@ -1,4 +1,4 @@
-import { Component, inject, signal, WritableSignal } from '@angular/core';
+import { Component, inject, signal, WritableSignal, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { ProgressBarModule } from 'primeng/progressbar';
 import { ProgressSpinnerModule } from 'primeng/progressspinner';
@@ -10,6 +10,7 @@ import { SkeletonModule } from 'primeng/skeleton';
   selector: 'app-advertisement',
   templateUrl: './advertisement.component.html',
   styleUrls: ['./advertisement.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [TopNavigationComponent, ProgressBarModule, ProgressSpinnerModule, SkeletonModule]
 })
 export class AdvertisementComponent {

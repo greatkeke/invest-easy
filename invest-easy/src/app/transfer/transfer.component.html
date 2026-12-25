@@ -28,7 +28,7 @@
             </div>
             <div class="p-field">
               <label for="amount" class="block mb-2 text-sm">Amount</label>
-              <p-inputNumber [(ngModel)]="inForm().amount" name="amount" required inputId="amount" mode="currency"
+              <p-input-number [(ngModel)]="inForm().amount" name="amount" required inputId="amount" mode="currency"
                 currency="USD" [min]="0" [max]="100000000" [step]="100" [showButtons]="true"
               size="small" />
             </div>
@@ -47,12 +47,12 @@
             </div>
             <!-- <div class="p-field">
             <label for="balance" class="block mb-2 text-sm">Available Balance</label>
-            <p-inputNumber [(ngModel)]="outForm().balance" name="balance" readonly inputId="balance" mode="currency"
-            currency="USD" size="small"></p-inputNumber>
+            <p-input-number [(ngModel)]="outForm().balance" name="balance" readonly inputId="balance" mode="currency"
+            currency="USD" size="small"></p-input-number>
           </div> -->
           <div class="p-field">
             <label for="amount" class="block mb-2 text-sm">Transfer Amount</label>
-            <p-inputNumber [(ngModel)]="outForm().amount" name="amount" required inputId="amount" mode="currency"
+            <p-input-number [(ngModel)]="outForm().amount" name="amount" required inputId="amount" mode="currency"
             currency="USD" size="small" />
           </div>
           <div class="p-field">

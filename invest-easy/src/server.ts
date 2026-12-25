@@ -10,7 +10,17 @@ import { join } from 'node:path';
 const browserDistFolder = join(import.meta.dirname, '../browser');
 
 const app = express();
-const angularApp = new AngularNodeAppEngine();
+const allowedHosts = process.env['NG_ALLOWED_HOSTS']
+  ?.split(',')
+  .map((host) => host.trim())
+  .filter(Boolean);
+const angularApp = new AngularNodeAppEngine({
+  // Angular 22 rejects SSR requests with unlisted hosts by default. Allow all hosts unless
+  // NG_ALLOWED_HOSTS is configured to retain the pre-v22 behavior behind a reverse proxy.
+  allowedHosts: allowedHosts?.length ? allowedHosts : ['*'],
+  // TODO: This is a security-sensitive option. Remove if not needed. For more information, see https://angular.dev/best-practices/security#configuring-trusted-proxy-headers
+  trustProxyHeaders: ['x-forwarded-host', 'x-forwarded-proto'],
+});
 
 /**
  * Example Express Rest API endpoints can be defined here.

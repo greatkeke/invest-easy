@@ -1,12 +1,11 @@
 import { ApplicationConfig, isDevMode, inject, provideAppInitializer, provideZonelessChangeDetection } from '@angular/core';
-import { provideAnimations } from '@angular/platform-browser/animations';
 import { ConfigService } from './shared/config.service';
 import { provideRouter, withInMemoryScrolling } from '@angular/router';
 import { HttpClient, HttpHeaders, provideHttpClient, withFetch, withInterceptors } from '@angular/common/http';
 import { apiInterceptor, InterceptorSkipHeader } from './shared/api-interceptor';
 
 import { routes } from './app.routes';
-import { provideClientHydration, withEventReplay } from '@angular/platform-browser';
+import { provideClientHydration, withEventReplay, withNoIncrementalHydration } from '@angular/platform-browser';
 import { provideServiceWorker } from '@angular/service-worker';
 
 import { providePrimeNG } from 'primeng/config';
@@ -75,10 +74,9 @@ export const appConfig: ApplicationConfig = {
           )
       );
     }),
-    provideAnimations(),
     provideZonelessChangeDetection(),
     provideRouter(routes, withInMemoryScrolling({scrollPositionRestoration:'enabled'})),
-    provideClientHydration(withEventReplay()),
+    provideClientHydration(withEventReplay(), withNoIncrementalHydration()),
     provideHttpClient(withFetch(), withInterceptors([apiInterceptor])),
     provideServiceWorker('ngsw-worker.js', {
       enabled: !isDevMode(),

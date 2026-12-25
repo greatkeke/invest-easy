@@ -1,4 +1,4 @@
-import { Component, OnInit, inject, signal, WritableSignal } from '@angular/core';
+import { Component, OnInit, inject, signal, WritableSignal, ChangeDetectionStrategy } from '@angular/core';
 import { MessageService } from 'primeng/api';
 import { ActivatedRoute, Router } from '@angular/router';
 import { ButtonModule } from 'primeng/button';
@@ -12,6 +12,7 @@ import { ToastModule } from 'primeng/toast';
   templateUrl: './instrument-detail.component.html',
   styleUrls: ['./instrument-detail.component.scss'],
   imports: [ButtonModule, CardModule, TopNavigationComponent, ToastModule],
+  changeDetection: ChangeDetectionStrategy.Eager,
   providers: [MessageService]
 })
 export class InstrumentDetailComponent implements OnInit {

@@ -1,4 +1,4 @@
-import { Component, OnInit, inject, signal } from '@angular/core';
+import { Component, OnInit, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { OrdersService, OrderDetail } from '../../shared/api-services/orders.service';
 import { TopNavigationComponent } from '../../shared/top-navigation/top-navigation.component';
@@ -21,6 +21,7 @@ import { SkeletonModule } from 'primeng/skeleton';
     SkeletonModule
   ],
   templateUrl: './order-detail.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './order-detail.component.scss'
 })
 export class OrderDetailComponent implements OnInit {

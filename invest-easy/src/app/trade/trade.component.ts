@@ -1,4 +1,4 @@
-import { Component, effect, inject, Signal, viewChild, signal } from '@angular/core';
+import { Component, effect, inject, Signal, viewChild, signal, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule, KeyValuePipe, ViewportScroller } from '@angular/common';
 import { ButtonModule } from 'primeng/button';
 import { TableModule } from 'primeng/table';
@@ -17,6 +17,7 @@ import { FxrateService } from '../shared/api-services/fxrate.service';
   standalone: true,
   imports: [CommonModule, HeaderComponent, ButtonModule, TableModule, OrdersComponent, KeyValuePipe],
   templateUrl: './trade.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./trade.component.scss']
 })
 export class TradeComponent {
