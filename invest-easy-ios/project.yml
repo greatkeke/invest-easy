@@ -1,0 +1,62 @@
+name: InvestEasy
+options:
+  bundleIdPrefix: com.investeasy
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+
+packages:
+  InvestEasyCore:
+    path: InvestEasyCore
+
+targets:
+  InvestEasy:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: InvestEasyApp
+        excludes:
+          - Info.plist
+    dependencies:
+      - package: InvestEasyCore
+        product: InvestEasyCore
+    info:
+      path: InvestEasyApp/Info.plist
+      properties:
+        CFBundleDisplayName: Invest Easy
+        CFBundleDevelopmentRegion: zh_CN
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+        ITSAppUsesNonExemptEncryption: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.investeasy.app
+        PRODUCT_NAME: InvestEasy
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "6.0"
+        SWIFT_STRICT_CONCURRENCY: complete
+        TARGETED_DEVICE_FAMILY: "1,2"
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        CODE_SIGN_STYLE: Automatic
+
+schemes:
+  InvestEasy:
+    build:
+      targets:
+        InvestEasy: all
+    run:
+      config: Debug
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release

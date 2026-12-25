@@ -1,0 +1,14 @@
+# Swift Package Manager build artifacts
+InvestEasyCore/.build/
+.swiftpm/
+Package.resolved
+
+# Xcode user state / derived data
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# macOS
+.DS_Store

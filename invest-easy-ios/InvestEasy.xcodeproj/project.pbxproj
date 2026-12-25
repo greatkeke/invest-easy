@@ -1,0 +1,422 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0121D69FE9008399EF53B972 /* TradeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF4AF3F5620713F2B0B9FF1D /* TradeView.swift */; };
+		01AFF2C770ED9B7FF2458B3E /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8164CE2C48326CDE58814661 /* SearchView.swift */; };
+		11963120ECF86E85BD4914C2 /* ReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55647B1B2A19E38A68B7BEDC /* ReportView.swift */; };
+		1E09E6E0E3DDC44296D64111 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14DAEF51523784227F509BCD /* SettingsView.swift */; };
+		24F13B08AF98BD2888B673CF /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46CDA0F592EA845A2BD44EEA /* Formatting.swift */; };
+		45E0A5509E560CD2CEF2F0CF /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 745F10A0180CAEF84D652DF1 /* RootView.swift */; };
+		54FEC059C7DAE9DD998A70D8 /* InvestEasyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B1863BD09FF3F78E697FF92 /* InvestEasyApp.swift */; };
+		6C8FF764FDA5C8F59C6BA9C8 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3DF460143CCB8C9494DF2B8 /* LoginView.swift */; };
+		8C50CC22BD0925DBEBC6CBF3 /* NewsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B76D1A18CFA1536087CD30A /* NewsView.swift */; };
+		958557F290F82C843D7FC160 /* InstrumentDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 799546F3C535A0D0D8A4C3F1 /* InstrumentDetailView.swift */; };
+		B2A7EC25D13841DDAD30FECB /* OrdersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 377B4F90009F73D730711763 /* OrdersView.swift */; };
+		BBBD38812E75E72F4E36FE29 /* InvestEasyCore in Frameworks */ = {isa = PBXBuildFile; productRef = C40456E15C3930982F38F8FF /* InvestEasyCore */; };
+		C74854870CDC31DCD4DE521A /* BaseURLEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ED95F681CAAA87B92EA71DB /* BaseURLEditorView.swift */; };
+		D9C03690DED226E417FFBE3F /* PriceLineChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0A9E6D165905E5A03EE9850 /* PriceLineChart.swift */; };
+		DD0FDEC53770BD6FFAC28805 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE6B3A66C8F36F7188EC43AB /* HomeView.swift */; };
+		E5B7760B55F92716A63DC4C5 /* MarketView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBDD989E3F63637CCEEF25BB /* MarketView.swift */; };
+		EDE916B0693E09F044120A44 /* KeychainTokenStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF3F8ABBAB1357F45CC6321D /* KeychainTokenStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		14DAEF51523784227F509BCD /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		377B4F90009F73D730711763 /* OrdersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrdersView.swift; sourceTree = "<group>"; };
+		3ED95F681CAAA87B92EA71DB /* BaseURLEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseURLEditorView.swift; sourceTree = "<group>"; };
+		46CDA0F592EA845A2BD44EEA /* Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatting.swift; sourceTree = "<group>"; };
+		55647B1B2A19E38A68B7BEDC /* ReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportView.swift; sourceTree = "<group>"; };
+		5B76D1A18CFA1536087CD30A /* NewsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsView.swift; sourceTree = "<group>"; };
+		6B1863BD09FF3F78E697FF92 /* InvestEasyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InvestEasyApp.swift; sourceTree = "<group>"; };
+		745F10A0180CAEF84D652DF1 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		799546F3C535A0D0D8A4C3F1 /* InstrumentDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstrumentDetailView.swift; sourceTree = "<group>"; };
+		8164CE2C48326CDE58814661 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		8A661B2F9C81B2AC7E3DABD6 /* InvestEasyCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = InvestEasyCore; path = InvestEasyCore; sourceTree = SOURCE_ROOT; };
+		AF4AF3F5620713F2B0B9FF1D /* TradeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TradeView.swift; sourceTree = "<group>"; };
+		C0A9E6D165905E5A03EE9850 /* PriceLineChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceLineChart.swift; sourceTree = "<group>"; };
+		C108F276338075BEFBDC3F22 /* InvestEasy.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = InvestEasy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DBDD989E3F63637CCEEF25BB /* MarketView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketView.swift; sourceTree = "<group>"; };
+		E3DF460143CCB8C9494DF2B8 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		FE6B3A66C8F36F7188EC43AB /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		FF3F8ABBAB1357F45CC6321D /* KeychainTokenStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainTokenStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1CD61135D6289833F1A7612B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BBBD38812E75E72F4E36FE29 /* InvestEasyCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A5E6E18A2C88CD704DF908D /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FF3F8ABBAB1357F45CC6321D /* KeychainTokenStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2AC4473B7B22AC4ACFA82FDB /* InvestEasyApp */ = {
+			isa = PBXGroup;
+			children = (
+				6B1863BD09FF3F78E697FF92 /* InvestEasyApp.swift */,
+				C45A59F08176A907F6BFD5E4 /* Components */,
+				0A5E6E18A2C88CD704DF908D /* Services */,
+				DB201E748BC388A7C932A231 /* Views */,
+			);
+			path = InvestEasyApp;
+			sourceTree = "<group>";
+		};
+		496DAA1ED859B4A63EB3C1FB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C108F276338075BEFBDC3F22 /* InvestEasy.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9944A87718E0FBC61C8A6A30 = {
+			isa = PBXGroup;
+			children = (
+				2AC4473B7B22AC4ACFA82FDB /* InvestEasyApp */,
+				D05DF450066037D517F485FB /* Packages */,
+				496DAA1ED859B4A63EB3C1FB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C45A59F08176A907F6BFD5E4 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				3ED95F681CAAA87B92EA71DB /* BaseURLEditorView.swift */,
+				46CDA0F592EA845A2BD44EEA /* Formatting.swift */,
+				C0A9E6D165905E5A03EE9850 /* PriceLineChart.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		D05DF450066037D517F485FB /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				8A661B2F9C81B2AC7E3DABD6 /* InvestEasyCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		DB201E748BC388A7C932A231 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FE6B3A66C8F36F7188EC43AB /* HomeView.swift */,
+				799546F3C535A0D0D8A4C3F1 /* InstrumentDetailView.swift */,
+				E3DF460143CCB8C9494DF2B8 /* LoginView.swift */,
+				DBDD989E3F63637CCEEF25BB /* MarketView.swift */,
+				5B76D1A18CFA1536087CD30A /* NewsView.swift */,
+				377B4F90009F73D730711763 /* OrdersView.swift */,
+				55647B1B2A19E38A68B7BEDC /* ReportView.swift */,
+				745F10A0180CAEF84D652DF1 /* RootView.swift */,
+				8164CE2C48326CDE58814661 /* SearchView.swift */,
+				14DAEF51523784227F509BCD /* SettingsView.swift */,
+				AF4AF3F5620713F2B0B9FF1D /* TradeView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		35D3C0965DA0F49D4911A04A /* InvestEasy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF82B11DE2632F88AE780549 /* Build configuration list for PBXNativeTarget "InvestEasy" */;
+			buildPhases = (
+				525691BAAB829FF1C2617929 /* Sources */,
+				1CD61135D6289833F1A7612B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = InvestEasy;
+			packageProductDependencies = (
+				C40456E15C3930982F38F8FF /* InvestEasyCore */,
+			);
+			productName = InvestEasy;
+			productReference = C108F276338075BEFBDC3F22 /* InvestEasy.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		ED4BED25BFF6977407915F01 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					35D3C0965DA0F49D4911A04A = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C2936C5323B2B791832DF25B /* Build configuration list for PBXProject "InvestEasy" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9944A87718E0FBC61C8A6A30;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8131F94FADD50A34E4EE2FDA /* XCLocalSwiftPackageReference "InvestEasyCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 496DAA1ED859B4A63EB3C1FB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				35D3C0965DA0F49D4911A04A /* InvestEasy */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		525691BAAB829FF1C2617929 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C74854870CDC31DCD4DE521A /* BaseURLEditorView.swift in Sources */,
+				24F13B08AF98BD2888B673CF /* Formatting.swift in Sources */,
+				DD0FDEC53770BD6FFAC28805 /* HomeView.swift in Sources */,
+				958557F290F82C843D7FC160 /* InstrumentDetailView.swift in Sources */,
+				54FEC059C7DAE9DD998A70D8 /* InvestEasyApp.swift in Sources */,
+				EDE916B0693E09F044120A44 /* KeychainTokenStore.swift in Sources */,
+				6C8FF764FDA5C8F59C6BA9C8 /* LoginView.swift in Sources */,
+				E5B7760B55F92716A63DC4C5 /* MarketView.swift in Sources */,
+				8C50CC22BD0925DBEBC6CBF3 /* NewsView.swift in Sources */,
+				B2A7EC25D13841DDAD30FECB /* OrdersView.swift in Sources */,
+				D9C03690DED226E417FFBE3F /* PriceLineChart.swift in Sources */,
+				11963120ECF86E85BD4914C2 /* ReportView.swift in Sources */,
+				45E0A5509E560CD2CEF2F0CF /* RootView.swift in Sources */,
+				01AFF2C770ED9B7FF2458B3E /* SearchView.swift in Sources */,
+				1E09E6E0E3DDC44296D64111 /* SettingsView.swift in Sources */,
+				0121D69FE9008399EF53B972 /* TradeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1990E40D4C599CCAA2BE717B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		652D350E2186ED25A62661E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9BBEB084AB38F8CDFB712E3A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = InvestEasyApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.investeasy.app;
+				PRODUCT_NAME = InvestEasy;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E38CDE93943331E8BF1781FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = InvestEasyApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.investeasy.app;
+				PRODUCT_NAME = InvestEasy;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AF82B11DE2632F88AE780549 /* Build configuration list for PBXNativeTarget "InvestEasy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E38CDE93943331E8BF1781FE /* Debug */,
+				9BBEB084AB38F8CDFB712E3A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C2936C5323B2B791832DF25B /* Build configuration list for PBXProject "InvestEasy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1990E40D4C599CCAA2BE717B /* Debug */,
+				652D350E2186ED25A62661E4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		8131F94FADD50A34E4EE2FDA /* XCLocalSwiftPackageReference "InvestEasyCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = InvestEasyCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C40456E15C3930982F38F8FF /* InvestEasyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = InvestEasyCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = ED4BED25BFF6977407915F01 /* Project object */;
+}
