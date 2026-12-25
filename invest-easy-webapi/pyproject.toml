@@ -6,7 +6,6 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "aiosqlite>=0.21.0",
-    "akshare>=1.17.80",
     "asyncer>=0.0.10",
     "fastapi-users-db-sqlalchemy>=7.0.0",
     "fastapi-users[sqlalchemy]>=15.0.1",

@@ -15,7 +15,7 @@ def write_file(tool_name:str, symbol: str, content:str):
 
     Raises:
         ValueError: 当参数为空或格式不正确时
-        RuntimeError: 当akshare API调用失败时
+        RuntimeError: 当缓存读写失败时
     """
     filename = f"./cache/{date.today().strftime("%Y%m%d")}_{tool_name}_{symbol}.json"
     
@@ -44,7 +44,7 @@ def read_file(tool_name:str, symbol: str):
 
     Raises:
         ValueError: 当参数为空或格式不正确时
-        RuntimeError: 当akshare API调用失败时
+        RuntimeError: 当缓存读写失败时
     """
     filename = f"./cache/{date.today().strftime("%Y%m%d")}_{tool_name}_{symbol}.json"
     

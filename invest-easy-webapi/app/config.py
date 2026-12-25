@@ -14,7 +14,6 @@ class Settings(BaseSettings):
     log_level: str = "INFO"  # Default log level
     log_max_size: int = 50  # Default max log size in MB
     log_backup_count: int = 5  # Default backup count
-    enable_ak_initialization: bool = False  # Default value, will be overridden by .env
     deepseek_api_key: str = ""
     # Report generation LLM configuration. Defaults preserve the legacy
     # DeepSeek behavior; DEEPSEEK_API_KEY remains a fallback for provider deepseek.
