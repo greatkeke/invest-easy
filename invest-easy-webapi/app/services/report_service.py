@@ -8,7 +8,6 @@ import uuid, os
 from datetime import datetime
 from ..domain.users import User
 from ..infrastructure.db import get_async_session
-from langchain.chat_models import init_chat_model
 from langchain.agents import create_tool_calling_agent, AgentExecutor
 from langchain.prompts import ChatPromptTemplate, PromptTemplate
 from langchain.output_parsers import ResponseSchema, StructuredOutputParser
@@ -22,20 +21,14 @@ from ..infrastructure.akshare_tools import (
     QueryStockValue,
 )
 from ..infrastructure.easy_tools import write_file, read_file
-from ..config import settings
+from ..infrastructure.llm_factory import create_chat_model, resolve_llm_config
 from langchain_core.agents import AgentFinish
 
 
 class ReportService:
     def __init__(self, session: Annotated[AsyncSession, Depends(get_async_session)]):
         self.session = session
-        self.model = init_chat_model(
-            model="deepseek-v4-pro",
-            model_provider="deepseek",
-            api_key=settings.deepseek_api_key,
-            streaming=True,
-            extra_body={"thinking": {"type": "disabled"}}
-        )
+        self.model = create_chat_model(resolve_llm_config())
 
     async def generate_report(self, user: User, report_code: str):
         """
