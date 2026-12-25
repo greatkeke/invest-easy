@@ -12,7 +12,7 @@ from langchain.agents import create_tool_calling_agent, AgentExecutor
 from langchain.prompts import ChatPromptTemplate, PromptTemplate
 from langchain.output_parsers import ResponseSchema, StructuredOutputParser
 from langchain_core.runnables import RunnableLambda
-from ..infrastructure.akshare_tools import (
+from ..infrastructure.futu_tools import (
     QueryStockFinacialReport,
     QueryStockHistoricalData,
     QueryStockNews,
