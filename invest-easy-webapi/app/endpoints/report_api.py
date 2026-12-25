@@ -4,8 +4,6 @@ from typing import Dict, Any, Optional
 from ..infrastructure.users import current_active_user, User
 from ..services.report_service import ReportService
 from fastapi.responses import StreamingResponse
-from langchain.chat_models import init_chat_model
-from ..config import settings
 from sse_starlette import EventSourceResponse
 
 router = APIRouter(

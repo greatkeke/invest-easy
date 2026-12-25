@@ -16,6 +16,15 @@ class Settings(BaseSettings):
     log_backup_count: int = 5  # Default backup count
     enable_ak_initialization: bool = False  # Default value, will be overridden by .env
     deepseek_api_key: str = ""
+    # Report generation LLM configuration. Defaults preserve the legacy
+    # DeepSeek behavior; DEEPSEEK_API_KEY remains a fallback for provider deepseek.
+    llm_provider: str = "deepseek"
+    llm_model: str = "deepseek-v4-pro"
+    llm_api_key: str = ""
+    llm_base_url: str = ""
+    llm_temperature: float | None = None
+    llm_max_tokens: int | None = None
+    llm_extra_body: str = ""  # JSON object merged into model extra_body
     enable_proto_encrypt: bool = False  # Enable FutuOpenD protocol encryption
     rsa_file_path: str = "./certs/rsa_private_key.pem"  # Path to RSA private key file for encryption
 
