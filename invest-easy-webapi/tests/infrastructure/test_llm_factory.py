@@ -322,24 +322,66 @@ class TestCreateChatModel:
             create_chat_model(config)
 
 
+class TestGetChatModel:
+    def test_reuses_model_for_same_config_and_rebuilds_when_config_changes(
+        self, monkeypatch
+    ):
+        calls = []
+
+        def fake_create_chat_model(config, *, streaming=True):
+            model = object()
+            calls.append((config, streaming, model))
+            return model
+
+        monkeypatch.setattr(llm_factory, "create_chat_model", fake_create_chat_model)
+        llm_factory.clear_chat_model_cache()
+
+        config = LLMConfig(
+            provider="deepseek",
+            model="deepseek-v4-pro",
+            api_key="sk-test",
+            base_url="http://127.0.0.1:9100/v1",
+        )
+        first = llm_factory.get_chat_model(config)
+        second = llm_factory.get_chat_model(config)
+
+        assert first is second
+        assert len(calls) == 1
+        assert calls[0][1] is True
+
+        changed = LLMConfig(
+            provider="deepseek",
+            model="deepseek-v4-pro",
+            api_key="sk-test",
+            base_url="http://127.0.0.1:9101/v1",
+        )
+        third = llm_factory.get_chat_model(changed)
+
+        assert third is not first
+        assert len(calls) == 2
+
+
 class TestReportServiceLLMIntegration:
     def test_report_service_uses_llm_factory(self, monkeypatch):
         sentinel = object()
         captured = {}
+        config = LLMConfig(
+            provider="deepseek",
+            model="deepseek-v4-pro",
+            api_key="sk-test",
+        )
 
-        def fake_create_chat_model(config, *, streaming=True):
-            captured["config"] = config
+        def fake_get_chat_model(resolved, *, streaming=True):
+            captured["config"] = resolved
             captured["streaming"] = streaming
             return sentinel
 
         monkeypatch.setattr(
-            report_service, "resolve_llm_config", lambda: "resolved-config"
+            report_service, "resolve_llm_config", lambda: config
         )
-        monkeypatch.setattr(
-            report_service, "create_chat_model", fake_create_chat_model
-        )
+        monkeypatch.setattr(report_service, "get_chat_model", fake_get_chat_model)
 
         service = report_service.ReportService(session=object())
 
         assert service.model is sentinel
-        assert captured == {"config": "resolved-config", "streaming": True}
+        assert captured == {"config": config, "streaming": True}
