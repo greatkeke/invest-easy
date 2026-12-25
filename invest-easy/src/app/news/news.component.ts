@@ -1,4 +1,4 @@
-import { Component, OnInit, HostListener, inject, signal } from '@angular/core';
+import { Component, OnInit, HostListener, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { HeaderComponent } from '../shared/header/header.component';
 import { NewsItem, NewsService } from '../shared/api-services/news.service';
@@ -9,6 +9,7 @@ import { SkeletonModule } from 'primeng/skeleton';
   standalone: true,
   imports: [CommonModule, HeaderComponent, SkeletonModule],
   templateUrl: './news.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./news.component.scss']
 })
 export class NewsComponent implements OnInit {

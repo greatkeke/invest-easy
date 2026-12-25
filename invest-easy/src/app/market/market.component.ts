@@ -1,4 +1,4 @@
-import { Component, OnInit, inject, signal, WritableSignal } from '@angular/core';
+import { Component, OnInit, inject, signal, WritableSignal, ChangeDetectionStrategy } from '@angular/core';
 import { MarketIndex, MarketService } from '../shared/api-services/market.service';
 import { WatchlistItem, WatchlistService } from '../shared/api-services/watchlist.service';
 import { MarketTemperatureService } from '../shared/api-services/market-temperature.service';
@@ -18,6 +18,7 @@ import { SkeletonModule } from 'primeng/skeleton';
   standalone: true,
   templateUrl: './market.component.html',
   styleUrls: ['./market.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [
     CommonModule,
     FormsModule,

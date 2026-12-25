@@ -1,4 +1,4 @@
-import { Component, OnInit, ElementRef, inject, input, output, viewChild, signal, model } from '@angular/core';
+import { Component, OnInit, ElementRef, inject, input, output, viewChild, signal, model, ChangeDetectionStrategy } from '@angular/core';
 
 import { FormsModule } from '@angular/forms';
 import { InputTextModule } from 'primeng/inputtext';
@@ -26,6 +26,7 @@ import { MessageService } from 'primeng/api';
   ],
   providers: [MessageService],
   templateUrl: './securities-query.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./securities-query.component.scss']
 })
 export class SecuritiesQueryComponent implements OnInit {

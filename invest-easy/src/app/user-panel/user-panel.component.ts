@@ -1,4 +1,4 @@
-import { Component, inject, output, signal } from '@angular/core';
+import { Component, inject, output, signal, ChangeDetectionStrategy } from '@angular/core';
 import { Location } from '@angular/common';
 import { ButtonModule } from 'primeng/button';
 import { Router } from '@angular/router';
@@ -11,6 +11,7 @@ import { AUTH_TOKEN_KEY } from '../shared/api-interceptor';
   templateUrl: './user-panel.component.html',
   styleUrl: './user-panel.component.scss',
   standalone: true,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [
     ButtonModule
 ]

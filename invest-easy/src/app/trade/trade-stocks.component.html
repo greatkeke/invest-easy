@@ -110,11 +110,11 @@
           <label class="block text-xs text-gray-700 mb-2">Trade type</label>
           <div class="flex gap-4 mb-4">
             <div class="flex items-center">
-              <p-radioButton name="tradeType" value="buy" [ngModel]="tradeType()" (ngModelChange)="tradeType.set($event)" inputId="buy" />
+              <p-radio-button name="tradeType" value="buy" [ngModel]="tradeType()" (ngModelChange)="tradeType.set($event)" inputId="buy" />
               <label for="buy" class="ml-2">Buy</label>
             </div>
             <div class="flex items-center">
-              <p-radioButton name="tradeType" value="sell" [ngModel]="tradeType()" (ngModelChange)="tradeType.set($event)" inputId="sell" />
+              <p-radio-button name="tradeType" value="sell" [ngModel]="tradeType()" (ngModelChange)="tradeType.set($event)" inputId="sell" />
               <label for="sell" class="ml-2">Sell</label>
             </div>
           </div>
@@ -127,14 +127,14 @@
 
         <div>
           <label class="block text-xs text-gray-700 mb-2">Price</label>
-          <p-inputNumber [(ngModel)]="orderForm().price" name="price" mode="currency" [currency]="orderForm().payFrom.ccy"
+          <p-input-number [(ngModel)]="orderForm().price" name="price" mode="currency" [currency]="orderForm().payFrom.ccy"
             [min]="0" [max]="1000000" [step]="0.001" [showButtons]="true" size="small" [minFractionDigits]="2"
           [maxFractionDigits]="3" />
         </div>
 
         <div>
           <label class="block text-xs text-gray-700 mb-2">Quantity</label>
-          <p-inputNumber [(ngModel)]="orderForm().quantity" name="quantity" [min]="100" [max]="1000000"
+          <p-input-number [(ngModel)]="orderForm().quantity" name="quantity" [min]="100" [max]="1000000"
             [showButtons]="true" buttonLayout="horizontal" incrementButtonIcon="pi pi-plus"
           decrementButtonIcon="pi pi-minus" size="small" inputStyleClass="max-w-20" [step]="100" />
         </div>

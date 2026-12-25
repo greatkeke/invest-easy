@@ -1,4 +1,4 @@
-import { Component, Input, OnInit, inject, signal } from '@angular/core';
+import { Component, Input, OnInit, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { ActivatedRoute } from '@angular/router';
@@ -32,6 +32,7 @@ import { ToastModule } from 'primeng/toast';
 ],
   templateUrl: './general-settings.component.html',
   styleUrl: './general-settings.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   providers: [MessageService]
 })
 export class GeneralSettingsComponent implements OnInit {

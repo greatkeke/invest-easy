@@ -12,7 +12,7 @@
             <app-account-selector [options]="accounts()" [(value)]="fromAccount"
             (selectChange)="onSelectChange($event, true)" name="fromAccount" />
 
-            <p-inputNumber [(ngModel)]="fromAmount" name="fromAmount" placeholder="Amount" mode="decimal"
+            <p-input-number [(ngModel)]="fromAmount" name="fromAmount" placeholder="Amount" mode="decimal"
             (onInput)="calculateAmount($event.value, true)" />
           </div>
 
@@ -42,7 +42,7 @@
             <app-account-selector [options]="accounts()" [(value)]="toAccount" name="toAccount"
             (selectChange)="onSelectChange($event)" />
 
-            <p-inputNumber [(ngModel)]="toAmount" name="toAmount" placeholder="Amount" mode="decimal"
+            <p-input-number [(ngModel)]="toAmount" name="toAmount" placeholder="Amount" mode="decimal"
             (onInput)="calculateAmount($event.value, false)" />
           </div>
 

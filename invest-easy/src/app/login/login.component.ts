@@ -1,4 +1,4 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { NgForm } from '@angular/forms';
 import { HttpClient, HttpHeaders } from '@angular/common/http';
 import { Router } from '@angular/router';
@@ -33,6 +33,7 @@ interface SignUpResponse {
   standalone: true,
   imports: [FormsModule, InputTextModule, PasswordModule, ButtonModule, InputIconModule, IconFieldModule, InputTextModule, IftaLabelModule, CheckboxModule, ImageModule, ProgressSpinnerModule],
   templateUrl: './login.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./login.component.scss']
 })
 export class LoginComponent {

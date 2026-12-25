@@ -1,4 +1,4 @@
-import { Component, OnInit, inject, signal } from '@angular/core';
+import { Component, OnInit, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { HistoryComponent } from '../history/history.component';
 import { ActivatedRoute, Router } from '@angular/router';
 import { FormsModule } from '@angular/forms';
@@ -36,6 +36,7 @@ import { AccountSelectorComponent } from '../shared/account-selector/account-sel
   ],
   templateUrl: './transfer.component.html',
   styleUrls: ['./transfer.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   providers: [MessageService]
 })
 export class TransferComponent implements OnInit {

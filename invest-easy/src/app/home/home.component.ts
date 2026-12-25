@@ -1,4 +1,4 @@
-import { Component, OnInit, signal, Signal, WritableSignal, inject } from '@angular/core';
+import { Component, OnInit, signal, Signal, WritableSignal, inject, ChangeDetectionStrategy } from '@angular/core';
 import { ButtonModule } from 'primeng/button';
 import { CardModule } from 'primeng/card';
 import { CommonModule } from '@angular/common';
@@ -12,6 +12,7 @@ import { SecuritiesQueryComponent } from '../securities-query/securities-query.c
   standalone: true,
   imports: [ButtonModule, CardModule, CommonModule, HeaderComponent, SecuritiesQueryComponent],
   templateUrl: './home.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./home.component.scss']
 })
 export class HomeComponent implements OnInit {

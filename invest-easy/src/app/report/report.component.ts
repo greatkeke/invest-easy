@@ -1,4 +1,4 @@
-import { Component, OnInit, ElementRef, inject, viewChild, signal, effect } from '@angular/core';
+import { Component, OnInit, ElementRef, inject, viewChild, signal, effect, ChangeDetectionStrategy } from '@angular/core';
 
 import { FormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
@@ -16,6 +16,7 @@ import { FinancialReport } from '../shared/models/financial-report';
   standalone: true,
   templateUrl: './report.component.html',
   styleUrls: ['./report.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [
     CommonModule,
     FormsModule,

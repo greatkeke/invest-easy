@@ -1,4 +1,4 @@
-import { Component, OnInit, inject, signal, computed, model } from '@angular/core';
+import { Component, OnInit, inject, signal, computed, model, ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
 import { InputNumberModule } from 'primeng/inputnumber';
@@ -30,6 +30,7 @@ import { RouterModule } from '@angular/router';
     RouterModule
   ],
   templateUrl: './exchange.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './exchange.component.scss'
 })
 export class ExchangeComponent implements OnInit {

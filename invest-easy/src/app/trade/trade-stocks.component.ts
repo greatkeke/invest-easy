@@ -1,4 +1,4 @@
-import { Component, inject, OnInit, PLATFORM_ID, signal } from '@angular/core';
+import { Component, inject, OnInit, PLATFORM_ID, signal, ChangeDetectionStrategy } from '@angular/core';
 import { TopNavigationComponent } from '../shared/top-navigation/top-navigation.component';
 import { CommonModule, isPlatformBrowser, Location } from '@angular/common';
 import { ButtonModule } from 'primeng/button';
@@ -52,6 +52,7 @@ interface ChartData {
   ],
   templateUrl: './trade-stocks.component.html',
   styleUrls: ['./trade-stocks.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   providers: [MessageService]
 })
 export class TradeStocksComponent implements OnInit {

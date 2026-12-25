@@ -1,4 +1,4 @@
-import { Component, inject, input, output, signal } from '@angular/core';
+import { Component, inject, input, output, signal, ChangeDetectionStrategy } from '@angular/core';
 import { Location } from '@angular/common';
 import { ButtonModule } from 'primeng/button';
 
@@ -7,6 +7,7 @@ import { ButtonModule } from 'primeng/button';
   selector: 'app-top-navigation',
   templateUrl: './top-navigation.component.html',
   imports: [ButtonModule],
+  changeDetection: ChangeDetectionStrategy.Eager,
   styles: []
 })
 export class TopNavigationComponent {

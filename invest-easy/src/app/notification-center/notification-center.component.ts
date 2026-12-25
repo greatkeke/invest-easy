@@ -1,4 +1,4 @@
-import { Component, signal, computed } from '@angular/core';
+import { Component, signal, computed, ChangeDetectionStrategy } from '@angular/core';
 import { DialogModule } from 'primeng/dialog';
 import { CommonModule } from '@angular/common';
 import { ButtonModule } from 'primeng/button';
@@ -8,6 +8,7 @@ import { ButtonModule } from 'primeng/button';
   standalone: true,
   imports: [DialogModule, CommonModule, ButtonModule],
   templateUrl: './notification-center.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './notification-center.component.scss'
 })
 export class NotificationCenterComponent {

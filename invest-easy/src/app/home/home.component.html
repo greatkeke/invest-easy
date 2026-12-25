@@ -6,8 +6,8 @@
       @for (promo of promotions(); track promo; let i = $index) {
         @if (promo.visible) {
           <p-card class="promo-card">
-            <button pButton icon="pi pi-times" class="p-button-rounded p-button-text close-btn"
-            (click)="closePromotion(i)"></button>
+            <button pButton iconOnly class="p-button-rounded p-button-text close-btn"
+            (click)="closePromotion(i)"><i class="pi pi-times"></i></button>
             <div class="card-header">
               <h3>{{promo.title}}</h3>
             </div>
@@ -51,8 +51,8 @@
 <div class="accounts-section">
   <div class="accounts-header">
     <h5 i18n class="font-semibold">Your Account</h5>
-    <button pButton icon="{{showBalance() ? 'pi pi-eye' : 'pi pi-eye-slash'}}"
-    class="p-button-rounded p-button-text balance-toggle" (click)="toggleBalanceVisibility()"></button>
+    <button pButton iconOnly
+    class="p-button-rounded p-button-text balance-toggle" (click)="toggleBalanceVisibility()"><i [class]="showBalance() ? 'pi pi-eye' : 'pi pi-eye-slash'"></i></button>
   </div>
   @if (account()) {
     <div class="accounts-grid">
@@ -63,7 +63,7 @@
         <div class="card-content">
           @if (showBalance()) {
             <div class="balance text-lg font-semibold text-right">
-              {{account()?.balance | currency:account()?.ccy}}
+              {{$safeNavigationMigration(account()?.balance) | currency:$safeNavigationMigration(account()?.ccy)}}
             </div>
           }
           @if (!showBalance()) {
