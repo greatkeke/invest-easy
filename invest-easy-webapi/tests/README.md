@@ -9,23 +9,23 @@ All tests use mocked Futu OpenD responses, so they do not require a running Open
 ```bash
 # Run all tests
 cd invest-easy-webapi
-uv sync --python 3.12
-uv run --python 3.12 pytest -q
+uv sync --python 3.15
+uv run --python 3.15 pytest -q
 
 # Run specific test file
-uv run --python 3.12 pytest tests/infrastructure/test_futu_tools.py
+uv run --python 3.15 pytest tests/infrastructure/test_futu_tools.py
 
 # Run specific test class
-uv run --python 3.12 pytest tests/infrastructure/test_futu_tools.py::TestFutuTools
+uv run --python 3.15 pytest tests/infrastructure/test_futu_tools.py::TestFutuTools
 
 # Run specific test method
-uv run --python 3.12 pytest tests/infrastructure/test_futu_tools.py::TestFutuTools::test_normalize_futu_code
+uv run --python 3.15 pytest tests/infrastructure/test_futu_tools.py::TestFutuTools::test_normalize_futu_code
 
 # Run with verbose output
-uv run --python 3.12 pytest -v
+uv run --python 3.15 pytest -v
 
 # Run with coverage
-uv run --python 3.12 pytest --cov=app --cov-report=html
+uv run --python 3.15 pytest --cov=app --cov-report=html
 ```
 
 ## Test Structure
@@ -62,7 +62,7 @@ class TestExample:
 
 ## Test Dependencies
 
-Test dependencies are declared in the `dev` dependency group in `pyproject.toml` and installed by `uv sync --python 3.12`.
+Test dependencies are declared in the `dev` dependency group in `pyproject.toml` and installed by `uv sync --python 3.15`.
 
 ## Continuous Integration
 
@@ -73,11 +73,11 @@ Tests are run automatically in CI/CD pipelines. Ensure all tests pass before pus
 ### Tests Not Discovered
 1. Verify pytest is installed in the uv environment
 2. Check `pytest.ini` configuration
-3. Try running `uv run --python 3.12 pytest --collect-only` to see if pytest can find tests
+3. Try running `uv run --python 3.15 pytest --collect-only` to see if pytest can find tests
 
 ### Import Errors
 1. Ensure you are running tests from the `invest-easy-webapi` directory
-2. Run tests through `uv run --python 3.12 ...`
+2. Run tests through `uv run --python 3.15 ...`
 3. Check that `__init__.py` files exist in package directories
 
 ### Async Test Issues

@@ -1,5 +1,7 @@
+import hashlib
 import json
 import logging
+import threading
 from dataclasses import dataclass, field
 from typing import Any, Dict, Optional
 from urllib.parse import urlparse
@@ -179,3 +181,52 @@ def create_chat_model(
             f"Failed to initialize LLM provider '{config.provider}' "
             f"with model '{config.model}': {exc}"
         ) from exc
+
+
+_MODEL_CACHE: Dict[str, BaseChatModel] = {}
+_MODEL_CACHE_LOCK = threading.Lock()
+
+
+def llm_config_cache_key(config: LLMConfig) -> str:
+    """Return a stable, non-reversible cache key for an LLM configuration."""
+    payload = json.dumps(
+        {
+            "provider": config.provider,
+            "model": config.model,
+            "api_key": config.api_key,
+            "base_url": config.base_url,
+            "temperature": config.temperature,
+            "max_tokens": config.max_tokens,
+            "extra_body": config.extra_body,
+        },
+        sort_keys=True,
+        ensure_ascii=False,
+    )
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()
+
+
+def get_chat_model(
+    config: Optional[LLMConfig] = None,
+    *,
+    streaming: bool = True,
+) -> BaseChatModel:
+    """Return a cached chat model for the given configuration.
+
+    Models are reused across requests as long as the resolved LLM config is
+    unchanged. Changing environment/settings produces a different key and a
+    new model instance.
+    """
+    resolved = config or resolve_llm_config()
+    key = f"{streaming}:{llm_config_cache_key(resolved)}"
+    with _MODEL_CACHE_LOCK:
+        model = _MODEL_CACHE.get(key)
+        if model is None:
+            model = create_chat_model(resolved, streaming=streaming)
+            _MODEL_CACHE[key] = model
+        return model
+
+
+def clear_chat_model_cache() -> None:
+    """Clear cached chat models (mainly useful for tests)."""
+    with _MODEL_CACHE_LOCK:
+        _MODEL_CACHE.clear()
