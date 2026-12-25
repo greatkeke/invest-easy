@@ -54,6 +54,13 @@ ng e2e
 
 Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
 
+## PrimeUI License
+
+PrimeNG 22 requires a PrimeUI license key. Never commit a real key: tracked environment files keep `primeUiLicense` empty, and `providePrimeNG` only passes `license` when the value is non-empty.
+
+- Local development: create the gitignored `src/environments/environment.development.ts` (based on `environment.ts`) and set `primeUiLicense: '<your key>'`. It is used by the `development` configuration via Angular `fileReplacements`.
+- Production / CI: inject the key at build time, e.g. write `src/environments/environment.prod.ts`'s `primeUiLicense` in a CI step (or replace the placeholder before `ng build --configuration production`) without committing the result.
+
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.

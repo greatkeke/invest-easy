@@ -12,6 +12,10 @@ import { providePrimeNG } from 'primeng/config';
 import Material from '@primeuix/themes/material';
 import { definePreset } from '@primeuix/themes';
 import { catchError, firstValueFrom, tap } from 'rxjs';
+import { environment } from '../environments/environment';
+
+// Optional field: local gitignored environment.development.ts files may omit it.
+const primeUiLicense: string | undefined = (environment as { primeUiLicense?: string }).primeUiLicense;
 
 const appPreset = definePreset(Material, {
   semantic: {
@@ -87,6 +91,7 @@ export const appConfig: ApplicationConfig = {
         preset: appPreset
       },
       ripple: true,
+      ...(primeUiLicense ? { license: primeUiLicense } : {})
     })
   ]
 };
