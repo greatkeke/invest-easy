@@ -1,3 +1,6 @@
 invest-easy-webapi/logs/*
 cache/*
 **/*/cache
+.dev/
+__pycache__/
+*.py[cod]
