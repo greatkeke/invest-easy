@@ -15,6 +15,7 @@ class Settings(BaseSettings):
     log_max_size: int = 50  # Default max log size in MB
     log_backup_count: int = 5  # Default backup count
     deepseek_api_key: str = ""
+    deepseek_api_base: str = ""
     # Report generation LLM configuration. Defaults preserve the legacy
     # DeepSeek behavior; DEEPSEEK_API_KEY remains a fallback for provider deepseek.
     llm_provider: str = "deepseek"

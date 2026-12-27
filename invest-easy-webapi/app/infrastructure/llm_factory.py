@@ -114,7 +114,10 @@ def resolve_llm_config(source: Optional[Settings] = None) -> LLMConfig:
         )
         raise LLMConfigError(f"LLM API key is not configured: {hint}")
 
-    base_url = (source.llm_base_url or "").strip() or None
+    base_url = (source.llm_base_url or "").strip()
+    if not base_url and provider == "deepseek":
+        base_url = (source.deepseek_api_base or "").strip()
+    base_url = base_url or None
     if base_url:
         parsed = urlparse(base_url)
         if parsed.scheme not in ("http", "https") or not parsed.netloc:
